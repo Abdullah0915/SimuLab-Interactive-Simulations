@@ -1,5 +1,7 @@
 # SimuLab — see how computing really works
 
+[![Live demo](https://img.shields.io/badge/Live%20demo-GitHub%20Pages-0b6e6e?style=for-the-badge)](https://abdullah0915.github.io/SimuLab-Interactive-Simulations/) ![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge) ![Vanilla JS](https://img.shields.io/badge/Vanilla%20JS-no%20build%20step-f7df1e?style=for-the-badge&logo=javascript&logoColor=black) ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen?style=for-the-badge)
+
 **SimuLab** is an interactive course in the style of *Algo Lab*, *Designed to Scale* and *Protocol Explorer*: every idea is an animated **isometric simulation** you step through. It covers three tracks: **Algorithms**, **System Design** and **Bitcoin**. You can change the inputs, watch the scene recompute, follow the pseudocode line by line, and finish each lesson with a short quiz.
 
 ![SimuLab home](docs/screenshots/home.jpg)
@@ -67,8 +69,8 @@ Dark mode:
 ### Run locally
 
 ```bash
-git clone https://github.com/<your-username>/simulab.git
-cd simulab
+git clone https://github.com/Abdullah0915/SimuLab-Interactive-Simulations.git
+cd SimuLab-Interactive-Simulations
 npm start            # → http://localhost:5173
 ```
 
@@ -92,13 +94,16 @@ npm test
 - `tests/sha256.test.mjs`: checks the SHA-256 implementation against the NIST vectors and 500 random comparisons with Node's `crypto`
 - `tests/lessons.test.mjs`: builds and renders every frame of every lesson headlessly and checks the lesson contract (no `NaN`/`undefined`, valid quiz answers…)
 
+### Quick start on Windows
+Download or clone the repo and double-click **`START.bat`**. It serves the app with Node.js (or Python if Node is not installed) and opens **http://localhost:5173** in your browser.
+
 ### Deploy (GitHub Pages)
 
 The site is fully static, so no build is needed:
 
 1. In the repository go to **Settings → Pages → Build and deployment**.
 2. Choose **Deploy from a branch**, then branch **`main`**, folder **`/ (root)`**, and save.
-3. After a minute the site is live at `https://<your-username>.github.io/simulab/`.
+3. After a minute the site is live at `https://abdullah0915.github.io/SimuLab-Interactive-Simulations/`.
 
 It also deploys as-is to Netlify, Vercel or Cloudflare Pages (build command: none; output directory: `/`).
 
