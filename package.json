@@ -1,0 +1,15 @@
+{
+  "name": "simulab",
+  "version": "1.0.0",
+  "description": "Interactive isometric simulations of algorithms, system design and Bitcoin — step through every idea.",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs 5173",
+    "dev": "node scripts/serve.mjs 5173",
+    "test": "node tests/sha256.test.mjs && node tests/lessons.test.mjs"
+  },
+  "keywords": ["algorithms", "system-design", "bitcoin", "visualization", "simulation", "education", "isometric", "svg"],
+  "author": "Abdullah Bin Saqib",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SimuLab · Interactive simulations of algorithms, systems &amp; blockchains</title>
+  <meta name="claude:search" content="SimuLab is an interactive course of animated isometric simulations covering algorithms, system design and Bitcoin. Learners step through lessons like binary search, quick sort, Dijkstra, load balancing, LRU caching, consistent hashing, SHA-256 and proof-of-work, change inputs, and take quizzes. Warm cream paper look with ink-outlined 3D blocks, similar to Algo Lab or an interactive algorithm visualizer." />
+  <meta name="description" content="SimuLab is an interactive course: every idea is an animated isometric simulation you step through — algorithms, system design and Bitcoin." />
+  <meta name="theme-color" content="#f4ede2" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <!-- App shell. Everything inside #app is rendered by src/main.js -->
+  <header class="topbar">
+    <button class="icon-btn only-mobile" id="menuBtn" aria-label="Toggle course menu">☰</button>
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="28" height="28"><g stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M16 4 27 10 16 16 5 10Z" fill="var(--accent)"/><path d="M5 10v9l11 6v-9Z" fill="var(--accent-2)"/><path d="M27 10v9l-11 6v-9Z" fill="var(--accent-3)"/></g></svg>
+      </span>
+      <span class="brand-name">Simu<b>Lab</b></span>
+    </a>
+    <nav class="topnav" id="topnav">
+      <a href="#/" data-nav="home">⌂ Home</a>
+      <a href="#/learn" data-nav="learn">▤ Learn</a>
+      <a href="#/playground/sorting" data-nav="playground">▶ Playground</a>
+      <a href="#/cheatsheets" data-nav="cheatsheets">≡ Cheatsheets</a>
+      <a href="#/progress" data-nav="progress">◔ Progress</a>
+    </nav>
+    <div class="topbar-right">
+      <button class="search-btn" id="searchBtn" aria-label="Search lessons"><span>⌕</span><span class="search-placeholder">Search lessons &amp; concepts…</span><kbd>Ctrl K</kbd></button>
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle dark mode">☾</button>
+      <div class="byline"><span>built by</span><b>Abdullah Bin Saqib</b></div>
+    </div>
+  </header>
+
+  <div id="app" class="app"></div>
+
+  <!-- Command palette (search) -->
+  <div class="palette" id="palette" hidden>
+    <div class="palette-box" role="dialog" aria-label="Search">
+      <input id="paletteInput" placeholder="Search lessons, concepts, playgrounds…" autocomplete="off" />
+      <ul id="paletteList"></ul>
+      <div class="palette-foot"><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Enter</kbd> open · <kbd>Esc</kbd> close</div>
+    </div>
+  </div>
+
+  <!-- Modal host (quizzes, celebrations) -->
+  <div class="modal" id="modal" hidden></div>
+  <div class="toast" id="toast" hidden></div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
